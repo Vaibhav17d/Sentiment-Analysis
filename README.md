@@ -1,6 +1,6 @@
 ## Sentiment Analysis
 <br>
-- Built a Sentiment Analysis project to classify text data into positive, negative, or neutral sentiments.
+- Built a Sentiment Analysis project to classify text data into positive, negative, or neutral sentiments.<br>
 - Utilized Natural Language Processing (NLP) techniques for text understanding and analysis.
 - Performed data preprocessing steps such as cleaning, tokenization, and stopword removal.
 - Applied feature extraction methods like TF-IDF / Count Vectorization to convert text into numerical form.
